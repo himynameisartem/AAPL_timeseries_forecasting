@@ -84,7 +84,7 @@
 1. Клонировать репозиторий:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/himynameisartem/AAPL_timeseries_forecasting.git
 cd APPL-timeseries_forecating
 ```
 
@@ -191,7 +191,7 @@ The notebook includes the following steps:
 1. Clone the repository:
 
 ```bash
-git clone <your-repo-url>
+git clone https://github.com/himynameisartem/AAPL_timeseries_forecasting.git
 cd APPL-timeseries_forecating
 ```
 
